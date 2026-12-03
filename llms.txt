@@ -154,6 +154,7 @@
 - [CPE02-Image-Office_Desk_Cover_EN.jpg](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/CPE02/images/CPE02-Image-Office_Desk_Cover_EN.jpg) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/CPE02/images/CPE02-Image-Office_Desk_Cover_EN.jpg) (images, jpg, 1440×2560): White CPE02 shown front-facing on a desk, with an office scene, a fiber-pending calendar, and English text.
 - [CPE02_Retail_Store_Connectivity_EN.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/CPE02/images/CPE02_Retail_Store_Connectivity_EN.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/CPE02/images/CPE02_Retail_Store_Connectivity_EN.png) (images, png, 1200×1500)
 - [CPE02 Fiber Pending Office](https://github.com/inhandnet/marketing-assets/releases/download/CPE02-en/CPE02-Video-Fiber_Pending_Office_EN.mov) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/CPE02/videos/CPE02%20Fiber%20Pending%20Office.mov) (videos, video)
+- [CPE02-Video-Holiday Rush-EN](https://github.com/inhandnet/marketing-assets/releases/download/CPE02-en/CPE02-Video-Holiday_Rush_EN.mp4) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/CPE02/videos/CPE02-Video-Holiday%20Rush-EN.mp4) (videos, video): English CPE02 Holiday Rush seasonal short video for promotional use.
 
 ### CR602 — 5G & 4G Routers / Battery-Powered Routers
 

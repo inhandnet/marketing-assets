@@ -1885,6 +1885,36 @@
       "description": ""
     },
     {
+      "path": "en/products/CPE02/videos/CPE02-Video-Holiday_Rush_EN.yml",
+      "lang": "en",
+      "section": "products",
+      "type": "videos",
+      "model": "CPE02",
+      "solution": null,
+      "format": "video",
+      "bytes": 304,
+      "url": "https://github.com/inhandnet/marketing-assets/releases/download/CPE02-en/CPE02-Video-Holiday_Rush_EN.mp4",
+      "url_cn": "https://media-hub.inhand.com.cn/en/products/CPE02/videos/CPE02-Video-Holiday%20Rush-EN.mp4",
+      "display_name": "CPE02",
+      "category": "5G & 4G Routers",
+      "category_slug": "routers",
+      "series": "Business Routers",
+      "group": "CPE02",
+      "video": {
+        "title": "CPE02-Video-Holiday Rush-EN",
+        "duration": "",
+        "subtitle": "",
+        "description": "",
+        "source": "release",
+        "file": "CPE02-Video-Holiday_Rush_EN.mp4",
+        "bytes": 10333079,
+        "download_global": "https://github.com/inhandnet/marketing-assets/releases/download/CPE02-en/CPE02-Video-Holiday_Rush_EN.mp4",
+        "updated_at": "2026-12-03T07:04:28Z"
+      },
+      "cn_key": "en/products/CPE02/videos/CPE02-Video-Holiday Rush-EN.mp4",
+      "description": "English CPE02 Holiday Rush seasonal short video for promotional use."
+    },
+    {
       "path": "en/products/CR602/brochures/CR602-Image-5G_Connectivity_for_RV_Travel_EN.pdf",
       "lang": "en",
       "section": "products",
