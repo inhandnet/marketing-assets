@@ -2379,6 +2379,27 @@
       "description": ""
     },
     {
+      "path": "en/products/CR602/images/CR602-Image-FIELD_Q&A_4_EN.png",
+      "lang": "en",
+      "section": "products",
+      "type": "images",
+      "model": "CR602",
+      "solution": null,
+      "format": "png",
+      "bytes": 6369955,
+      "url": "https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/CR602/images/CR602-Image-FIELD_Q%26A_4_EN.png",
+      "url_cn": "https://media-hub.inhand.com.cn/en/products/CR602/images/CR602-Image-FIELD_Q%26A_4_EN.png",
+      "display_name": "CR602",
+      "category": "5G & 4G Routers",
+      "category_slug": "routers",
+      "series": "Battery-Powered Routers",
+      "group": "CR602",
+      "width": 2160,
+      "height": 2700,
+      "thumb": "_generated/thumbs/en/products/CR602/images/CR602-Image-FIELD_Q&A_4_EN.png.webp",
+      "description": ""
+    },
+    {
       "path": "en/products/CR602/images/CR602-Image-Feature_Cards_Blue_EN.png",
       "lang": "en",
       "section": "products",
