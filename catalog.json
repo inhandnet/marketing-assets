@@ -10164,6 +10164,27 @@
       "description": "A CR602 router appears inside a busy food truck during customer service, with English plug-and-play promotional text."
     },
     {
+      "path": "en/products/CR602/images/CR602-image-Christmas_EN.jpg",
+      "lang": "en",
+      "section": "products",
+      "type": "images",
+      "model": "CR602",
+      "solution": null,
+      "format": "jpg",
+      "bytes": 1284128,
+      "url": "https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/CR602/images/CR602-image-Christmas_EN.jpg",
+      "url_cn": "https://media-hub.inhand.com.cn/en/products/CR602/images/CR602-image-Christmas_EN.jpg",
+      "display_name": "CR602",
+      "category": "5G & 4G Routers",
+      "category_slug": "routers",
+      "series": "Battery-Powered Routers",
+      "group": "CR602",
+      "width": 1122,
+      "height": 1402,
+      "thumb": "_generated/thumbs/en/products/CR602/images/CR602-image-Christmas_EN.jpg.webp",
+      "description": "English Christmas poster showing a ribbon-wrapped CR602 beside gifts, a checkout counter, and a coffee stall at a festive market."
+    },
+    {
       "path": "en/products/CR602/videos/CR602-Video-3D_FIN_EN.yml",
       "lang": "en",
       "section": "products",
