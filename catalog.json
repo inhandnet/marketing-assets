@@ -19,6 +19,24 @@
       "description": "映翰通全场景 5G 路由器中文产品合集，覆盖商用、户外、工业和车载场景。"
     },
     {
+      "path": "zh/brand/company/InHand_EC-图片-EC系列单图_ZH.jpg",
+      "lang": "zh",
+      "section": "brand",
+      "type": "company",
+      "model": null,
+      "solution": null,
+      "format": "jpg",
+      "bytes": 1192636,
+      "url": "https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/brand/company/InHand_EC-%E5%9B%BE%E7%89%87-EC%E7%B3%BB%E5%88%97%E5%8D%95%E5%9B%BE_ZH.jpg",
+      "url_cn": "https://media-hub.inhand.com.cn/zh/brand/company/InHand_EC-%E5%9B%BE%E7%89%87-EC%E7%B3%BB%E5%88%97%E5%8D%95%E5%9B%BE_ZH.jpg",
+      "category": "品牌资料",
+      "group": "公司介绍 / 画册 / 资质荣誉",
+      "width": 1575,
+      "height": 1968,
+      "thumb": "_generated/thumbs/zh/brand/company/InHand_EC-图片-EC系列单图_ZH.jpg.webp",
+      "description": "中文海报，展示蓝色展台上的六款 EC 系列 AI 边缘计算机，并标注各型号的算力。"
+    },
+    {
       "path": "zh/products/CPE02/images/CPE02-图片-白色CPE02置于办公桌前_ZH.jpg",
       "lang": "zh",
       "section": "products",
@@ -8390,6 +8408,24 @@
       "group": "Company profile",
       "thumb": "_generated/thumbs/en/brand/company/InHand_5G_Routers_Portfolio_EN.pdf.webp",
       "description": "English 5G router portfolio covering business, battery-powered, outdoor, industrial, and in-vehicle connectivity scenarios."
+    },
+    {
+      "path": "en/brand/company/InHand_EC-image-EC_series_EN.jpg",
+      "lang": "en",
+      "section": "brand",
+      "type": "company",
+      "model": null,
+      "solution": null,
+      "format": "jpg",
+      "bytes": 1185578,
+      "url": "https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/brand/company/InHand_EC-image-EC_series_EN.jpg",
+      "url_cn": "https://media-hub.inhand.com.cn/en/brand/company/InHand_EC-image-EC_series_EN.jpg",
+      "category": "Brand",
+      "group": "Company profile",
+      "width": 1575,
+      "height": 1968,
+      "thumb": "_generated/thumbs/en/brand/company/InHand_EC-image-EC_series_EN.jpg.webp",
+      "description": "English lineup poster showing six EC Series AI edge computers on a blue display, with computing power labels for each model."
     },
     {
       "path": "en/products/CPE02/images/CPE02-Image-Office_Desk_Cover_EN.jpg",

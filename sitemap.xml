@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://inhandnet.github.io/marketing-assets/</loc></url>
   <url><loc>https://inhandnet.github.io/marketing-assets/_generated/gallery/zh.html</loc>
+    <image:image><image:loc>https://inhandnet.github.io/marketing-assets/zh/brand/company/InHand_EC-%E5%9B%BE%E7%89%87-EC%E7%B3%BB%E5%88%97%E5%8D%95%E5%9B%BE_ZH.jpg</image:loc></image:image>
     <image:image><image:loc>https://inhandnet.github.io/marketing-assets/zh/products/CPE02/images/CPE02-%E5%9B%BE%E7%89%87-%E7%99%BD%E8%89%B2CPE02%E7%BD%AE%E4%BA%8E%E5%8A%9E%E5%85%AC%E6%A1%8C%E5%89%8D_ZH.jpg</image:loc></image:image>
     <image:image><image:loc>https://inhandnet.github.io/marketing-assets/zh/products/CPE02/images/CPE02_1_ZH.png</image:loc></image:image>
     <image:image><image:loc>https://inhandnet.github.io/marketing-assets/zh/products/CPE02/images/CPE02_2_ZH.png</image:loc></image:image>
@@ -355,6 +356,7 @@
     <image:image><image:loc>https://inhandnet.github.io/marketing-assets/zh/solutions/IWOS/images/IWOS_Smart_Overhead_Line_Sensor-09_ZH.png</image:loc></image:image>
   </url>
   <url><loc>https://inhandnet.github.io/marketing-assets/_generated/gallery/en.html</loc>
+    <image:image><image:loc>https://inhandnet.github.io/marketing-assets/en/brand/company/InHand_EC-image-EC_series_EN.jpg</image:loc></image:image>
     <image:image><image:loc>https://inhandnet.github.io/marketing-assets/en/products/CPE02/images/CPE02-Image-Office_Desk_Cover_EN.jpg</image:loc></image:image>
     <image:image><image:loc>https://inhandnet.github.io/marketing-assets/en/products/CPE02/images/CPE02_1_EN.png</image:loc></image:image>
     <image:image><image:loc>https://inhandnet.github.io/marketing-assets/en/products/CPE02/images/CPE02_2_EN.png</image:loc></image:image>

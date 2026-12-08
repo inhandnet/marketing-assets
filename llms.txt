@@ -611,6 +611,7 @@
 ### 公司介绍 / 画册 / 资质荣誉 — 品牌资料
 
 - [InHand_5G_Routers_Portfolio_CN_ZH.pdf](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/brand/company/InHand_5G_Routers_Portfolio_CN_ZH.pdf) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/brand/company/InHand_5G_Routers_Portfolio_CN_ZH.pdf) (company, pdf): 映翰通全场景 5G 路由器中文产品合集，覆盖商用、户外、工业和车载场景。
+- [InHand_EC-图片-EC系列单图_ZH.jpg](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/brand/company/InHand_EC-%E5%9B%BE%E7%89%87-EC%E7%B3%BB%E5%88%97%E5%8D%95%E5%9B%BE_ZH.jpg) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/brand/company/InHand_EC-%E5%9B%BE%E7%89%87-EC%E7%B3%BB%E5%88%97%E5%8D%95%E5%9B%BE_ZH.jpg) (company, jpg, 1575×1968): 中文海报，展示蓝色展台上的六款 EC 系列 AI 边缘计算机，并标注各型号的算力。
 
 ## English assets (en)
 
@@ -1409,3 +1410,4 @@
 
 - [InHand_5G_4G_Routers_Brochure_EN.pdf](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/brand/company/InHand_5G_4G_Routers_Brochure_EN.pdf) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/brand/company/InHand_5G_4G_Routers_Brochure_EN.pdf) (company, pdf): English 5G and 4G router portfolio brochure covering business, outdoor, battery-powered, vehicle, and industrial routers, plus cloud services and selection guides.
 - [InHand_5G_Routers_Portfolio_EN.pdf](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/brand/company/InHand_5G_Routers_Portfolio_EN.pdf) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/brand/company/InHand_5G_Routers_Portfolio_EN.pdf) (company, pdf): English 5G router portfolio covering business, battery-powered, outdoor, industrial, and in-vehicle connectivity scenarios.
+- [InHand_EC-image-EC_series_EN.jpg](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/brand/company/InHand_EC-image-EC_series_EN.jpg) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/brand/company/InHand_EC-image-EC_series_EN.jpg) (company, jpg, 1575×1968): English lineup poster showing six EC Series AI edge computers on a blue display, with computing power labels for each model.
