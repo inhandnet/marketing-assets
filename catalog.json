@@ -7912,6 +7912,36 @@
       "description": "XCR624 水库监测中文多图素材，展示水库场景、设备组合与国产连接主题，适合方案展示。"
     },
     {
+      "path": "zh/products/XCR624/videos/XCR624-Video-Domestic_Technology_Stack_ZH.yml",
+      "lang": "zh",
+      "section": "products",
+      "type": "videos",
+      "model": "XCR624",
+      "solution": null,
+      "format": "video",
+      "bytes": 347,
+      "url": "https://github.com/inhandnet/marketing-assets/releases/download/XCR624-zh/XCR624-Video-Domestic_Technology_Stack_ZH.mp4",
+      "url_cn": "https://media-hub.inhand.com.cn/zh/products/XCR624/videos/XCR624-Video-Domestic_Technology_Stack-ZH.mp4",
+      "display_name": "XCR624",
+      "category": "5G & 4G 路由器",
+      "category_slug": "routers",
+      "series": "工业路由器",
+      "group": "XCR624",
+      "video": {
+        "title": "XCR624-Video-Domestic_Technology_Stack-ZH",
+        "duration": "",
+        "subtitle": "",
+        "description": "",
+        "source": "release",
+        "file": "XCR624-Video-Domestic_Technology_Stack_ZH.mp4",
+        "bytes": 12198703,
+        "download_global": "https://github.com/inhandnet/marketing-assets/releases/download/XCR624-zh/XCR624-Video-Domestic_Technology_Stack_ZH.mp4",
+        "updated_at": "2026-12-10T02:01:45Z"
+      },
+      "cn_key": "zh/products/XCR624/videos/XCR624-Video-Domestic_Technology_Stack-ZH.mp4",
+      "description": "XCR624 中文视频，展示信创路由器的机柜安装与全栈国产化主题。"
+    },
+    {
       "path": "zh/products/XCR624/videos/XCR624-Video-Industrial_Site_ZH.yml",
       "lang": "zh",
       "section": "products",
@@ -10279,6 +10309,36 @@
       },
       "cn_key": "en/products/CR602/videos/CR602_3D_SHORT_2.mp4",
       "description": "A 3D animation presents the CR602 connecting various devices and highlights its compact design."
+    },
+    {
+      "path": "en/products/CR602/videos/CR602-Video-Airport_Terminal_EN.yml",
+      "lang": "en",
+      "section": "products",
+      "type": "videos",
+      "model": "CR602",
+      "solution": null,
+      "format": "video",
+      "bytes": 316,
+      "url": "https://github.com/inhandnet/marketing-assets/releases/download/CR602-en/CR602-Video-Airport_Terminal_EN.mov",
+      "url_cn": "https://media-hub.inhand.com.cn/en/products/CR602/videos/CR602-Video-Airport_Terminal-EN.mov",
+      "display_name": "CR602",
+      "category": "5G & 4G Routers",
+      "category_slug": "routers",
+      "series": "Battery-Powered Routers",
+      "group": "CR602",
+      "video": {
+        "title": "CR602-Video-Airport_Terminal-EN",
+        "duration": "",
+        "subtitle": "",
+        "description": "",
+        "source": "release",
+        "file": "CR602-Video-Airport_Terminal_EN.mov",
+        "bytes": 23535327,
+        "download_global": "https://github.com/inhandnet/marketing-assets/releases/download/CR602-en/CR602-Video-Airport_Terminal_EN.mov",
+        "updated_at": "2026-12-10T02:01:39Z"
+      },
+      "cn_key": "en/products/CR602/videos/CR602-Video-Airport_Terminal-EN.mov",
+      "description": "English video featuring the CR602 5G cellular router in an airport terminal scenario."
     },
     {
       "path": "en/products/CR602/videos/CR602-Video-Animation_EN.yml",
