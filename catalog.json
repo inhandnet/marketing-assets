@@ -1183,7 +1183,7 @@
       "model": "EC942",
       "solution": null,
       "format": "png",
-      "bytes": 630142,
+      "bytes": 315665,
       "url": "https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/EC942/images/EC942_1_ZH.png",
       "url_cn": "https://media-hub.inhand.com.cn/zh/products/EC942/images/EC942_1_ZH.png",
       "display_name": "EC942",
@@ -1194,7 +1194,7 @@
       "width": 2000,
       "height": 2000,
       "thumb": "_generated/thumbs/zh/products/EC942/images/EC942_1_ZH.png.webp",
-      "description": "EC942 产品外观图，透明背景，展示设备外观视图，适合官网产品展示。"
+      "description": "EC942 竖放斜视图，展示前面板接口和侧面散热结构。透明背景。"
     },
     {
       "path": "zh/products/EC942/images/EC942_2_ZH.png",
@@ -1204,7 +1204,7 @@
       "model": "EC942",
       "solution": null,
       "format": "png",
-      "bytes": 344738,
+      "bytes": 225830,
       "url": "https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/EC942/images/EC942_2_ZH.png",
       "url_cn": "https://media-hub.inhand.com.cn/zh/products/EC942/images/EC942_2_ZH.png",
       "display_name": "EC942",
@@ -1215,7 +1215,7 @@
       "width": 2000,
       "height": 2000,
       "thumb": "_generated/thumbs/zh/products/EC942/images/EC942_2_ZH.png.webp",
-      "description": "EC942 产品外观图，透明背景，展示设备外观视图，适合官网产品展示。"
+      "description": "EC942 竖放正视图，展示前面板。透明背景。"
     },
     {
       "path": "zh/products/EC942/images/EC942_3_ZH.png",
@@ -1225,7 +1225,7 @@
       "model": "EC942",
       "solution": null,
       "format": "png",
-      "bytes": 302954,
+      "bytes": 243666,
       "url": "https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/EC942/images/EC942_3_ZH.png",
       "url_cn": "https://media-hub.inhand.com.cn/zh/products/EC942/images/EC942_3_ZH.png",
       "display_name": "EC942",
@@ -1236,7 +1236,7 @@
       "width": 2000,
       "height": 2000,
       "thumb": "_generated/thumbs/zh/products/EC942/images/EC942_3_ZH.png.webp",
-      "description": "EC942 产品外观图，透明背景，展示设备外观视图，适合官网产品展示。"
+      "description": "EC942 横放正视图，展示端子和接口。透明背景。"
     },
     {
       "path": "zh/products/EC942/images/EC942_4_ZH.png",
@@ -1246,7 +1246,7 @@
       "model": "EC942",
       "solution": null,
       "format": "png",
-      "bytes": 1990200,
+      "bytes": 313474,
       "url": "https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/EC942/images/EC942_4_ZH.png",
       "url_cn": "https://media-hub.inhand.com.cn/zh/products/EC942/images/EC942_4_ZH.png",
       "display_name": "EC942",
@@ -1257,7 +1257,7 @@
       "width": 2000,
       "height": 2000,
       "thumb": "_generated/thumbs/zh/products/EC942/images/EC942_4_ZH.png.webp",
-      "description": "EC942 产品外观图，透明背景，展示设备外观视图，适合官网产品展示。"
+      "description": "EC942 横放斜视图，展示前面板接口和机壳。透明背景。"
     },
     {
       "path": "zh/products/EC942/images/EC942_5_ZH.png",
@@ -1267,7 +1267,7 @@
       "model": "EC942",
       "solution": null,
       "format": "png",
-      "bytes": 328961,
+      "bytes": 208037,
       "url": "https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/EC942/images/EC942_5_ZH.png",
       "url_cn": "https://media-hub.inhand.com.cn/zh/products/EC942/images/EC942_5_ZH.png",
       "display_name": "EC942",
@@ -1278,7 +1278,7 @@
       "width": 2000,
       "height": 2000,
       "thumb": "_generated/thumbs/zh/products/EC942/images/EC942_5_ZH.png.webp",
-      "description": "EC942 产品外观图，透明背景，展示设备外观视图，适合官网产品展示。"
+      "description": "EC942 端面图，展示天线接口和电源输入。透明背景。"
     },
     {
       "path": "zh/products/EC954/images/EC954-1_ZH.png",
@@ -12088,7 +12088,7 @@
       "model": "EC942",
       "solution": null,
       "format": "png",
-      "bytes": 630142,
+      "bytes": 315665,
       "url": "https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/EC942/images/EC942_1_EN.png",
       "url_cn": "https://media-hub.inhand.com.cn/en/products/EC942/images/EC942_1_EN.png",
       "display_name": "EC942",
@@ -12099,7 +12099,7 @@
       "width": 2000,
       "height": 2000,
       "thumb": "_generated/thumbs/en/products/EC942/images/EC942_1_EN.png.webp",
-      "description": "EC942 product image on a transparent background, showing an exterior view for website product presentation."
+      "description": "Upright angled view showing the front ports and finned side of the EC942 on a transparent background."
     },
     {
       "path": "en/products/EC942/images/EC942_2_EN.png",
@@ -12109,7 +12109,7 @@
       "model": "EC942",
       "solution": null,
       "format": "png",
-      "bytes": 344738,
+      "bytes": 225830,
       "url": "https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/EC942/images/EC942_2_EN.png",
       "url_cn": "https://media-hub.inhand.com.cn/en/products/EC942/images/EC942_2_EN.png",
       "display_name": "EC942",
@@ -12120,7 +12120,7 @@
       "width": 2000,
       "height": 2000,
       "thumb": "_generated/thumbs/en/products/EC942/images/EC942_2_EN.png.webp",
-      "description": "EC942 product image on a transparent background, showing an exterior view for website product presentation."
+      "description": "Straight-on upright view of the front panel of the EC942 on a transparent background."
     },
     {
       "path": "en/products/EC942/images/EC942_3_EN.png",
@@ -12130,7 +12130,7 @@
       "model": "EC942",
       "solution": null,
       "format": "png",
-      "bytes": 302954,
+      "bytes": 243666,
       "url": "https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/EC942/images/EC942_3_EN.png",
       "url_cn": "https://media-hub.inhand.com.cn/en/products/EC942/images/EC942_3_EN.png",
       "display_name": "EC942",
@@ -12141,7 +12141,7 @@
       "width": 2000,
       "height": 2000,
       "thumb": "_generated/thumbs/en/products/EC942/images/EC942_3_EN.png.webp",
-      "description": "EC942 product image on a transparent background, showing an exterior view for website product presentation."
+      "description": "Horizontal front view showing the terminals and ports of the EC942 on a transparent background."
     },
     {
       "path": "en/products/EC942/images/EC942_4_EN.png",
@@ -12151,7 +12151,7 @@
       "model": "EC942",
       "solution": null,
       "format": "png",
-      "bytes": 1990200,
+      "bytes": 313474,
       "url": "https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/EC942/images/EC942_4_EN.png",
       "url_cn": "https://media-hub.inhand.com.cn/en/products/EC942/images/EC942_4_EN.png",
       "display_name": "EC942",
@@ -12162,7 +12162,7 @@
       "width": 2000,
       "height": 2000,
       "thumb": "_generated/thumbs/en/products/EC942/images/EC942_4_EN.png.webp",
-      "description": "EC942 product image on a transparent background, showing an exterior view for website product presentation."
+      "description": "Horizontal angled view showing the front ports and top housing of the EC942 on a transparent background."
     },
     {
       "path": "en/products/EC942/images/EC942_5_EN.png",
@@ -12172,7 +12172,7 @@
       "model": "EC942",
       "solution": null,
       "format": "png",
-      "bytes": 328961,
+      "bytes": 208037,
       "url": "https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/EC942/images/EC942_5_EN.png",
       "url_cn": "https://media-hub.inhand.com.cn/en/products/EC942/images/EC942_5_EN.png",
       "display_name": "EC942",
@@ -12183,7 +12183,7 @@
       "width": 2000,
       "height": 2000,
       "thumb": "_generated/thumbs/en/products/EC942/images/EC942_5_EN.png.webp",
-      "description": "EC942 product image on a transparent background, showing an exterior view for website product presentation."
+      "description": "End panel view showing antenna connectors and power input of the EC942 on a transparent background."
     },
     {
       "path": "en/products/EC954/images/EC954-1_EN.png",

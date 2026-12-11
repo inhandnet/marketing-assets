@@ -98,11 +98,11 @@
 
 ### EC942 — AI 边缘计算机
 
-- [EC942_1_ZH.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/EC942/images/EC942_1_ZH.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/products/EC942/images/EC942_1_ZH.png) (images, png, 2000×2000): EC942 产品外观图，透明背景，展示设备外观视图，适合官网产品展示。
-- [EC942_2_ZH.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/EC942/images/EC942_2_ZH.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/products/EC942/images/EC942_2_ZH.png) (images, png, 2000×2000): EC942 产品外观图，透明背景，展示设备外观视图，适合官网产品展示。
-- [EC942_3_ZH.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/EC942/images/EC942_3_ZH.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/products/EC942/images/EC942_3_ZH.png) (images, png, 2000×2000): EC942 产品外观图，透明背景，展示设备外观视图，适合官网产品展示。
-- [EC942_4_ZH.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/EC942/images/EC942_4_ZH.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/products/EC942/images/EC942_4_ZH.png) (images, png, 2000×2000): EC942 产品外观图，透明背景，展示设备外观视图，适合官网产品展示。
-- [EC942_5_ZH.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/EC942/images/EC942_5_ZH.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/products/EC942/images/EC942_5_ZH.png) (images, png, 2000×2000): EC942 产品外观图，透明背景，展示设备外观视图，适合官网产品展示。
+- [EC942_1_ZH.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/EC942/images/EC942_1_ZH.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/products/EC942/images/EC942_1_ZH.png) (images, png, 2000×2000): EC942 竖放斜视图，展示前面板接口和侧面散热结构。透明背景。
+- [EC942_2_ZH.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/EC942/images/EC942_2_ZH.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/products/EC942/images/EC942_2_ZH.png) (images, png, 2000×2000): EC942 竖放正视图，展示前面板。透明背景。
+- [EC942_3_ZH.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/EC942/images/EC942_3_ZH.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/products/EC942/images/EC942_3_ZH.png) (images, png, 2000×2000): EC942 横放正视图，展示端子和接口。透明背景。
+- [EC942_4_ZH.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/EC942/images/EC942_4_ZH.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/products/EC942/images/EC942_4_ZH.png) (images, png, 2000×2000): EC942 横放斜视图，展示前面板接口和机壳。透明背景。
+- [EC942_5_ZH.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/EC942/images/EC942_5_ZH.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/products/EC942/images/EC942_5_ZH.png) (images, png, 2000×2000): EC942 端面图，展示天线接口和电源输入。透明背景。
 
 ### EC954 — AI 边缘计算机
 
@@ -815,11 +815,11 @@
 
 ### EC942 — AI Edge Computers
 
-- [EC942_1_EN.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/EC942/images/EC942_1_EN.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/EC942/images/EC942_1_EN.png) (images, png, 2000×2000): EC942 product image on a transparent background, showing an exterior view for website product presentation.
-- [EC942_2_EN.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/EC942/images/EC942_2_EN.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/EC942/images/EC942_2_EN.png) (images, png, 2000×2000): EC942 product image on a transparent background, showing an exterior view for website product presentation.
-- [EC942_3_EN.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/EC942/images/EC942_3_EN.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/EC942/images/EC942_3_EN.png) (images, png, 2000×2000): EC942 product image on a transparent background, showing an exterior view for website product presentation.
-- [EC942_4_EN.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/EC942/images/EC942_4_EN.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/EC942/images/EC942_4_EN.png) (images, png, 2000×2000): EC942 product image on a transparent background, showing an exterior view for website product presentation.
-- [EC942_5_EN.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/EC942/images/EC942_5_EN.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/EC942/images/EC942_5_EN.png) (images, png, 2000×2000): EC942 product image on a transparent background, showing an exterior view for website product presentation.
+- [EC942_1_EN.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/EC942/images/EC942_1_EN.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/EC942/images/EC942_1_EN.png) (images, png, 2000×2000): Upright angled view showing the front ports and finned side of the EC942 on a transparent background.
+- [EC942_2_EN.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/EC942/images/EC942_2_EN.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/EC942/images/EC942_2_EN.png) (images, png, 2000×2000): Straight-on upright view of the front panel of the EC942 on a transparent background.
+- [EC942_3_EN.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/EC942/images/EC942_3_EN.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/EC942/images/EC942_3_EN.png) (images, png, 2000×2000): Horizontal front view showing the terminals and ports of the EC942 on a transparent background.
+- [EC942_4_EN.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/EC942/images/EC942_4_EN.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/EC942/images/EC942_4_EN.png) (images, png, 2000×2000): Horizontal angled view showing the front ports and top housing of the EC942 on a transparent background.
+- [EC942_5_EN.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/EC942/images/EC942_5_EN.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/EC942/images/EC942_5_EN.png) (images, png, 2000×2000): End panel view showing antenna connectors and power input of the EC942 on a transparent background.
 
 ### EC954 — AI Edge Computers
 
