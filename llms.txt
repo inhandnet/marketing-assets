@@ -993,6 +993,14 @@
 - [IR624 DIN Rail Install](https://github.com/inhandnet/marketing-assets/releases/download/IR624-en/IR624-Video-DIN_Rail_Install_EN.mp4) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/IR624/videos/IR624%20DIN%20Rail%20Install.mp4) (videos, video)
 - [IR624 back-en v2](https://github.com/inhandnet/marketing-assets/releases/download/IR624-en/IR624-Video-Medical_Imaging_EN.mp4) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/IR624/videos/IR624%20back-en%20v2.mp4) (videos, video): Medical imaging equipment and its operational data are being presented.
 
+### IR924 — 
+
+- [IR924-1_EN.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/IR924/images/IR924-1_EN.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/IR924/images/IR924-1_EN.png) (images, png, 2000×2000): IR924 front panel with Ethernet ports and status indicators on a transparent background.
+- [IR924-2_EN.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/IR924/images/IR924-2_EN.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/IR924/images/IR924-2_EN.png) (images, png, 2000×2000): Upright angled view of the IR924 showing its front panel and side housing on a transparent background.
+- [IR924-3_EN.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/IR924/images/IR924-3_EN.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/IR924/images/IR924-3_EN.png) (images, png, 2000×2000): IR924 end panel with cellular connectors, SIM slots and a power terminal on a transparent background.
+- [IR924-4_EN.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/IR924/images/IR924-4_EN.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/IR924/images/IR924-4_EN.png) (images, png, 2000×2000): Horizontal angled view of the IR924 showing the Ethernet and cellular connector panels on a transparent background.
+- [IR924-5_EN.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/IR924/images/IR924-5_EN.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/IR924/images/IR924-5_EN.png) (images, png, 2000×2000): Horizontal angled view of the IR924 highlighting the cellular connectors and dual SIM slots on a transparent background.
+
 ### IR925 — 5G & 4G Routers / Industrial Routers
 
 - [IR925-1_EN.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/IR925/images/IR925-1_EN.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/IR925/images/IR925-1_EN.png) (images, png, 2000×2000): IR925 product image on a transparent background, showing an exterior view for website product presentation.

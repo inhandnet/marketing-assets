@@ -13,6 +13,11 @@
 - `zh/products/FWA12/images/FWA12-图片-正面置于蓝色圆形展台上_ZH.jpg`：型号 `FWA12` 不在中文官网 inhand.com.cn的产品列表中，请检查拼写或是否放错语言
 - `en/products/CR602/images/CR602-Image-5G_backup_EN.png`：23.7 MB，超过 20 MB，可以说「压缩并上传素材」压缩图片
 - `en/products/CR602/images/CR602-Image-Router_Sits_Ice_Cream_EN.png`：20.1 MB，超过 20 MB，可以说「压缩并上传素材」压缩图片
+- `en/products/IR924/images/IR924-1_EN.png`：型号 `IR924` 不在英文官网 inhand.com的产品列表中，请检查拼写或是否放错语言
+- `en/products/IR924/images/IR924-2_EN.png`：型号 `IR924` 不在英文官网 inhand.com的产品列表中，请检查拼写或是否放错语言
+- `en/products/IR924/images/IR924-3_EN.png`：型号 `IR924` 不在英文官网 inhand.com的产品列表中，请检查拼写或是否放错语言
+- `en/products/IR924/images/IR924-4_EN.png`：型号 `IR924` 不在英文官网 inhand.com的产品列表中，请检查拼写或是否放错语言
+- `en/products/IR924/images/IR924-5_EN.png`：型号 `IR924` 不在英文官网 inhand.com的产品列表中，请检查拼写或是否放错语言
 - `en/products/ODU12/images/ODU12-Image-Rooftop_Restaurant_Sunset_EN.png`：22.0 MB，超过 20 MB，可以说「压缩并上传素材」压缩图片
 - `en/products/ODU12/images/ODU12-Image-Rural_Outdoor_5G_Coming_Soon_EN.png`：22.3 MB，超过 20 MB，可以说「压缩并上传素材」压缩图片
 - `en/products/ODU12/images/ODU12-Image-Urban_Outdoor_5G_Coming_Soon_EN.png`：22.0 MB，超过 20 MB，可以说「压缩并上传素材」压缩图片
