@@ -89,6 +89,7 @@
 
 ### EC5550 — AI 边缘计算机
 
+- [EC5550-工业视觉质检-_ZH.jpg](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/EC5550/images/EC5550-%E5%B7%A5%E4%B8%9A%E8%A7%86%E8%A7%89%E8%B4%A8%E6%A3%80-_ZH.jpg) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/products/EC5550/images/EC5550-%E5%B7%A5%E4%B8%9A%E8%A7%86%E8%A7%89%E8%B4%A8%E6%A3%80-_ZH.jpg) (images, jpg, 1200×1500): EC5550 中文工业视觉质检海报，对比人工与 AI 检测，标注金属板的划痕、裂纹和凹痕。
 - [EC5550_1_ZH.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/EC5550/images/EC5550_1_ZH.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/products/EC5550/images/EC5550_1_ZH.png) (images, png, 2000×2000): EC5550 产品外观图，透明背景，展示设备外观视图，适合官网产品展示。
 - [EC5550_2_ZH.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/EC5550/images/EC5550_2_ZH.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/products/EC5550/images/EC5550_2_ZH.png) (images, png, 2000×2000): EC5550 产品外观图，透明背景，展示设备外观视图，适合官网产品展示。
 - [EC5550_3_ZH.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/EC5550/images/EC5550_3_ZH.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/products/EC5550/images/EC5550_3_ZH.png) (images, png, 2000×2000): EC5550 产品外观图，透明背景，展示设备外观视图，适合官网产品展示。
@@ -805,6 +806,7 @@
 
 ### EC5550 — AI Edge Computers
 
+- [EC5550-image-AI-powered_visual_inspection_EN.jpg](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/EC5550/images/EC5550-image-AI-powered_visual_inspection_EN.jpg) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/EC5550/images/EC5550-image-AI-powered_visual_inspection_EN.jpg) (images, jpg, 1200×1500): English EC5550 poster contrasting manual and AI visual inspection, with scratches, cracks and dents marked on a metal plate.
 - [EC5550_1_EN.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/EC5550/images/EC5550_1_EN.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/EC5550/images/EC5550_1_EN.png) (images, png, 2000×2000): EC5550 product image on a transparent background, showing an exterior view for website product presentation.
 - [EC5550_2_EN.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/EC5550/images/EC5550_2_EN.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/EC5550/images/EC5550_2_EN.png) (images, png, 2000×2000): EC5550 product image on a transparent background, showing an exterior view for website product presentation.
 - [EC5550_3_EN.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/EC5550/images/EC5550_3_EN.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/EC5550/images/EC5550_3_EN.png) (images, png, 2000×2000): EC5550 product image on a transparent background, showing an exterior view for website product presentation.
