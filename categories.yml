@@ -9,6 +9,7 @@ zh:
     slug: access-points
     models:
     - EAP600
+    - OAP700
   - name: AI 边缘计算机
     slug: ai-edge-computers
     models:
@@ -35,9 +36,9 @@ zh:
     models:
     - InDTU311
     - InDTU312
-    - InDTU323
     - InDTU951
     - InDTU954C
+    - OAP700
   - name: 边缘网关 & 边缘计算机
     slug: edge-gateway-edge-computer
     models:
@@ -90,6 +91,7 @@ zh:
       - IR315
       - IR602
       - IR624
+      - IR654
       - IR925
       - XCR624
     - name: 室外路由器
@@ -155,6 +157,7 @@ en:
     slug: access-points
     models:
     - EAP600
+    - OAP700
   - name: AI Edge Computers
     slug: ai-edge-computers
     models:
@@ -243,6 +246,7 @@ en:
       - IR315
       - IR602
       - IR624
+      - IR924
       - IR925
     - name: Outdoor Routers
       slug: outdoor-odu
