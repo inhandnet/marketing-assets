@@ -6374,6 +6374,36 @@
       "description": "ODU12 户外应用中文文字快闪宣传视频。"
     },
     {
+      "path": "zh/products/ODU12/videos/ODU12_Video-fa0ccd_ZH.yml",
+      "lang": "zh",
+      "section": "products",
+      "type": "videos",
+      "model": "ODU12",
+      "solution": null,
+      "format": "video",
+      "bytes": 293,
+      "url": "https://github.com/inhandnet/marketing-assets/releases/download/ODU12-zh/ODU12_Video-fa0ccd_ZH.mov",
+      "url_cn": "https://media-hub.inhand.com.cn/zh/products/ODU12/videos/ODU12-%E8%A7%86%E9%A2%91-%E4%B8%80%E7%BA%BF%E7%9B%B8%E8%BF%9E-ZH.mov",
+      "display_name": "ODU12",
+      "category": "5G & 4G 路由器",
+      "category_slug": "routers",
+      "series": "室外路由器",
+      "group": "ODU12",
+      "video": {
+        "title": "ODU12-视频-一线相连-ZH",
+        "duration": "",
+        "subtitle": "",
+        "description": "",
+        "source": "release",
+        "file": "ODU12_Video-fa0ccd_ZH.mov",
+        "bytes": 20842225,
+        "download_global": "https://github.com/inhandnet/marketing-assets/releases/download/ODU12-zh/ODU12_Video-fa0ccd_ZH.mov",
+        "updated_at": "2026-12-15T08:06:45Z"
+      },
+      "cn_key": "zh/products/ODU12/videos/ODU12-视频-一线相连-ZH.mov",
+      "description": "ODU12 中文视频，主题为一线相连。"
+    },
+    {
       "path": "zh/products/ODU2002/images/ODU2002-01_ZH.png",
       "lang": "zh",
       "section": "products",
@@ -18736,6 +18766,36 @@
       },
       "cn_key": "en/products/ODU12/videos/ODU12_CN——FIX.mov",
       "description": "The ODU12 device is shown in front of its packaging."
+    },
+    {
+      "path": "en/products/ODU12/videos/ODU12-Video-Single_Cable_Connectivity_EN.yml",
+      "lang": "en",
+      "section": "products",
+      "type": "videos",
+      "model": "ODU12",
+      "solution": null,
+      "format": "video",
+      "bytes": 343,
+      "url": "https://github.com/inhandnet/marketing-assets/releases/download/ODU12-en/ODU12-Video-Single_Cable_Connectivity_EN.mov",
+      "url_cn": "https://media-hub.inhand.com.cn/en/products/ODU12/videos/ODU12-Video-Single_Cable_Connectivity-EN.mov",
+      "display_name": "ODU12",
+      "category": "5G & 4G Routers",
+      "category_slug": "routers",
+      "series": "Outdoor Routers",
+      "group": "ODU12",
+      "video": {
+        "title": "ODU12-Video-Single_Cable_Connectivity-EN",
+        "duration": "",
+        "subtitle": "",
+        "description": "",
+        "source": "release",
+        "file": "ODU12-Video-Single_Cable_Connectivity_EN.mov",
+        "bytes": 21352142,
+        "download_global": "https://github.com/inhandnet/marketing-assets/releases/download/ODU12-en/ODU12-Video-Single_Cable_Connectivity_EN.mov",
+        "updated_at": "2026-12-15T08:05:06Z"
+      },
+      "cn_key": "en/products/ODU12/videos/ODU12-Video-Single_Cable_Connectivity-EN.mov",
+      "description": "English ODU12 video about single-cable connectivity."
     },
     {
       "path": "en/products/ODU12/videos/ODU12-Video-UNBOXING_EN.yml",
