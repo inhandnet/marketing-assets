@@ -15330,6 +15330,25 @@
       "description": "IR654 upright angled view showing the Ethernet panel and side of the housing, on a transparent background."
     },
     {
+      "path": "en/products/IR924/brochures/IR924-LTE-450-Backhaul-for-Power-Distribution-Sites_EN.pdf",
+      "lang": "en",
+      "section": "products",
+      "type": "brochures",
+      "model": "IR924",
+      "solution": null,
+      "format": "pdf",
+      "bytes": 1761811,
+      "url": "https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/IR924/brochures/IR924-LTE-450-Backhaul-for-Power-Distribution-Sites_EN.pdf",
+      "url_cn": "https://media-hub.inhand.com.cn/en/products/IR924/brochures/IR924-LTE-450-Backhaul-for-Power-Distribution-Sites_EN.pdf",
+      "display_name": "IR924",
+      "category": "5G & 4G Routers",
+      "category_slug": "routers",
+      "series": "Industrial Routers",
+      "group": "IR924",
+      "thumb": "_generated/thumbs/en/products/IR924/brochures/IR924-LTE-450-Backhaul-for-Power-Distribution-Sites_EN.pdf.webp",
+      "description": "English IR924 case carousel on LTE 450 backhaul for meter readings from power distribution sites with limited fiber access."
+    },
+    {
       "path": "en/products/IR924/brochures/IR924-images-new_product_release_EN.pdf",
       "lang": "en",
       "section": "products",
