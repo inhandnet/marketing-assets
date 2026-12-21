@@ -3686,6 +3686,25 @@
       "description": "IR654 透明背景产品图，竖立斜视，可见网口面板和机身侧面。"
     },
     {
+      "path": "zh/products/IR654/images/IR654-多图-产品特性点卡片和场景简介_ZH.pdf",
+      "lang": "zh",
+      "section": "products",
+      "type": "images",
+      "model": "IR654",
+      "solution": null,
+      "format": "pdf",
+      "bytes": 5629899,
+      "url": "https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/IR654/images/IR654-%E5%A4%9A%E5%9B%BE-%E4%BA%A7%E5%93%81%E7%89%B9%E6%80%A7%E7%82%B9%E5%8D%A1%E7%89%87%E5%92%8C%E5%9C%BA%E6%99%AF%E7%AE%80%E4%BB%8B_ZH.pdf",
+      "url_cn": "https://media-hub.inhand.com.cn/zh/products/IR654/images/IR654-%E5%A4%9A%E5%9B%BE-%E4%BA%A7%E5%93%81%E7%89%B9%E6%80%A7%E7%82%B9%E5%8D%A1%E7%89%87%E5%92%8C%E5%9C%BA%E6%99%AF%E7%AE%80%E4%BB%8B_ZH.pdf",
+      "display_name": "IR654",
+      "category": "5G & 4G 路由器",
+      "category_slug": "routers",
+      "series": "工业路由器",
+      "group": "IR654",
+      "thumb": "_generated/thumbs/zh/products/IR654/images/IR654-多图-产品特性点卡片和场景简介_ZH.pdf.webp",
+      "description": ""
+    },
+    {
       "path": "zh/products/IR654/images/IR654-多图-新品发布_ZH.jpg",
       "lang": "zh",
       "section": "products",

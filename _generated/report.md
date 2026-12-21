@@ -26,10 +26,11 @@
 - `en/products/ODU12/images/ODU12-Image-Rural_Outdoor_5G_Coming_Soon_EN.png`：22.3 MB，超过 20 MB，可以说「压缩并上传素材」压缩图片
 - `en/products/ODU12/images/ODU12-Image-Urban_Outdoor_5G_Coming_Soon_EN.png`：22.0 MB，超过 20 MB，可以说「压缩并上传素材」压缩图片
 
-## 没有描述的素材（34 个，说「补全素材描述」可补上）
+## 没有描述的素材（35 个，说「补全素材描述」可补上）
 
 · zh/products/CPE02/images/CPE02_Retail_Store_Connectivity_ZH.png
 · zh/products/IR602/videos/IR602-Video-Factory_Monitoring_ZH.yml
+· zh/products/IR654/images/IR654-多图-产品特性点卡片和场景简介_ZH.pdf
 · zh/products/VR624/images/VR624-Image-FIELD_Q&A_1_ZH.jpg
 · zh/products/VR624/images/VR624_In_Vehicle_Connectivity_Card_ZH.jpg
 · zh/products/VR624/images/VR624_In_Vehicle_Router_Integrating_Feature_Points_with_Scenarios__ZH.pdf
