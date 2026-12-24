@@ -481,6 +481,7 @@
 - [OAP700-多图-新品发布_ZH.jpg](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/OAP700/images/OAP700-%E5%A4%9A%E5%9B%BE-%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83_ZH.jpg) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/products/OAP700/images/OAP700-%E5%A4%9A%E5%9B%BE-%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83_ZH.jpg) (images, jpg, 900×13452): OAP700 中文新品发布长图，展示户外无线接入点和室外覆盖场景。
 - [OAP700-Video-Seamless_Mobility-ZH](https://github.com/inhandnet/marketing-assets/releases/download/OAP700-zh/OAP700-Video-Seamless_Mobility_ZH.mov) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/products/OAP700/videos/OAP700-Video-Seamless_Mobility-ZH.mov) (videos, video): OAP700 中文视频，展示景区步道定向覆盖和户外广场无线覆盖。
 - [OAP700-Video-Tourist_Destination_WiFi_Coverage-ZH](https://github.com/inhandnet/marketing-assets/releases/download/OAP700-zh/OAP700-Video-Tourist_Destination_WiFi_Coverage_ZH.mp4) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/products/OAP700/videos/OAP700-Video-Tourist_Destination_WiFi_Coverage-ZH.mp4) (videos, video): OAP700 中文视频，展示景区广场和步道的 Wi-Fi 覆盖，以及定向和全向天线模式。
+- [OAP-太阳雨-创意视频-ZH](https://github.com/inhandnet/marketing-assets/releases/download/OAP700-zh/OAP700_OAP_ZH.mp4) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/products/OAP700/videos/OAP-%E5%A4%AA%E9%98%B3%E9%9B%A8-%E5%88%9B%E6%84%8F%E8%A7%86%E9%A2%91-ZH.mp4) (videos, video): OAP700 中文创意视频《太阳雨》，主题是雨天的户外 Wi-Fi。
 
 ### ODU12 — 5G & 4G 路由器 / 室外路由器
 
@@ -1291,6 +1292,7 @@
 - [OAP700-Product_Image-Rear_View_with_Bracket_EN.png](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/OAP700/images/OAP700-Product_Image-Rear_View_with_Bracket_EN.png) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/OAP700/images/OAP700-Product_Image-Rear_View_with_Bracket_EN.png) (images, png, 2000×2000): OAP700 rear view with mounting bracket, on a transparent background.
 - [OAP700-Video-Seamless_Mobility-EN](https://github.com/inhandnet/marketing-assets/releases/download/OAP700-en/OAP700-Video-Seamless_Mobility_EN.mov) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/OAP700/videos/OAP700-Video-Seamless_Mobility-EN.mov) (videos, video): English OAP700 video showing Wi-Fi coverage along tourist walkways and in outdoor plazas.
 - [OAP700-Video-Tourist_Destination_WiFi_Coverage-EN](https://github.com/inhandnet/marketing-assets/releases/download/OAP700-en/OAP700-Video-Tourist_Destination_WiFi_Coverage_EN.mp4) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/OAP700/videos/OAP700-Video-Tourist_Destination_WiFi_Coverage-EN.mp4) (videos, video): English OAP700 video showing Wi-Fi coverage in tourist plazas and walkways with switchable antenna modes.
+- [OAP-Who's keeping the Wi-Fi dry](https://github.com/inhandnet/marketing-assets/releases/download/OAP700-en/OAP700_OAP-Whos_keeping_the_Wi-Fi_dry_EN.mp4) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/en/products/OAP700/videos/OAP-Who%27s%20keeping%20the%20Wi-Fi%20dry.mp4) (videos, video): English OAP700 creative video titled Who’s Keeping the Wi-Fi Dry?
 
 ### ODU12 — 5G & 4G Routers / Outdoor Routers
 

@@ -6546,6 +6546,36 @@
       "description": "OAP700 中文视频，展示景区广场和步道的 Wi-Fi 覆盖，以及定向和全向天线模式。"
     },
     {
+      "path": "zh/products/OAP700/videos/OAP700_OAP_ZH.yml",
+      "lang": "zh",
+      "section": "products",
+      "type": "videos",
+      "model": "OAP700",
+      "solution": null,
+      "format": "video",
+      "bytes": 279,
+      "url": "https://github.com/inhandnet/marketing-assets/releases/download/OAP700-zh/OAP700_OAP_ZH.mp4",
+      "url_cn": "https://media-hub.inhand.com.cn/zh/products/OAP700/videos/OAP-%E5%A4%AA%E9%98%B3%E9%9B%A8-%E5%88%9B%E6%84%8F%E8%A7%86%E9%A2%91-ZH.mp4",
+      "display_name": "OAP700",
+      "category": "工业无线数据传输终端",
+      "category_slug": "dtu",
+      "series": null,
+      "group": "OAP700",
+      "video": {
+        "title": "OAP-太阳雨-创意视频-ZH",
+        "duration": "",
+        "subtitle": "",
+        "description": "",
+        "source": "release",
+        "file": "OAP700_OAP_ZH.mp4",
+        "bytes": 18865966,
+        "download_global": "https://github.com/inhandnet/marketing-assets/releases/download/OAP700-zh/OAP700_OAP_ZH.mp4",
+        "updated_at": "2026-12-24T06:21:45Z"
+      },
+      "cn_key": "zh/products/OAP700/videos/OAP-太阳雨-创意视频-ZH.mp4",
+      "description": "OAP700 中文创意视频《太阳雨》，主题是雨天的户外 Wi-Fi。"
+    },
+    {
       "path": "zh/products/ODU12/brochures/ODU12-图片-产品亮点_ZH.pdf",
       "lang": "zh",
       "section": "products",
@@ -19127,6 +19157,36 @@
       },
       "cn_key": "en/products/OAP700/videos/OAP700-Video-Tourist_Destination_WiFi_Coverage-EN.mp4",
       "description": "English OAP700 video showing Wi-Fi coverage in tourist plazas and walkways with switchable antenna modes."
+    },
+    {
+      "path": "en/products/OAP700/videos/OAP700_OAP-Whos_keeping_the_Wi-Fi_dry_EN.yml",
+      "lang": "en",
+      "section": "products",
+      "type": "videos",
+      "model": "OAP700",
+      "solution": null,
+      "format": "video",
+      "bytes": 335,
+      "url": "https://github.com/inhandnet/marketing-assets/releases/download/OAP700-en/OAP700_OAP-Whos_keeping_the_Wi-Fi_dry_EN.mp4",
+      "url_cn": "https://media-hub.inhand.com.cn/en/products/OAP700/videos/OAP-Who%27s%20keeping%20the%20Wi-Fi%20dry.mp4",
+      "display_name": "OAP700",
+      "category": "Access Points",
+      "category_slug": "access-points",
+      "series": null,
+      "group": "OAP700",
+      "video": {
+        "title": "OAP-Who's keeping the Wi-Fi dry",
+        "duration": "",
+        "subtitle": "",
+        "description": "",
+        "source": "release",
+        "file": "OAP700_OAP-Whos_keeping_the_Wi-Fi_dry_EN.mp4",
+        "bytes": 19310562,
+        "download_global": "https://github.com/inhandnet/marketing-assets/releases/download/OAP700-en/OAP700_OAP-Whos_keeping_the_Wi-Fi_dry_EN.mp4",
+        "updated_at": "2026-12-24T06:21:21Z"
+      },
+      "cn_key": "en/products/OAP700/videos/OAP-Who's keeping the Wi-Fi dry.mp4",
+      "description": "English OAP700 creative video titled Who’s Keeping the Wi-Fi Dry?"
     },
     {
       "path": "en/products/ODU12/brochures/ODU12-Image-Product-View-Series_EN.pdf",
