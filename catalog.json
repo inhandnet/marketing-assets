@@ -3786,6 +3786,36 @@
       "description": "IR654 中文视频，展示工厂车间的无线联网和设备调度场景。"
     },
     {
+      "path": "zh/products/IR654/videos/IR654_Video-3878fb_ZH.yml",
+      "lang": "zh",
+      "section": "products",
+      "type": "videos",
+      "model": "IR654",
+      "solution": null,
+      "format": "video",
+      "bytes": 280,
+      "url": "https://github.com/inhandnet/marketing-assets/releases/download/IR654-zh/IR654_Video-3878fb_ZH.mp4",
+      "url_cn": "https://media-hub.inhand.com.cn/zh/products/IR654/videos/IR654-%E5%AE%BD%E6%B8%A9-ZH.mp4",
+      "display_name": "IR654",
+      "category": "5G & 4G 路由器",
+      "category_slug": "routers",
+      "series": "工业路由器",
+      "group": "IR654",
+      "video": {
+        "title": "IR654-宽温-ZH",
+        "duration": "",
+        "subtitle": "",
+        "description": "",
+        "source": "release",
+        "file": "IR654_Video-3878fb_ZH.mp4",
+        "bytes": 16644164,
+        "download_global": "https://github.com/inhandnet/marketing-assets/releases/download/IR654-zh/IR654_Video-3878fb_ZH.mp4",
+        "updated_at": "2026-12-24T08:38:26Z"
+      },
+      "cn_key": "zh/products/IR654/videos/IR654-宽温-ZH.mp4",
+      "description": "IR654 中文创意视频，主题为宽温运行。"
+    },
+    {
       "path": "zh/products/IR925/images/IR925-1_ZH.png",
       "lang": "zh",
       "section": "products",

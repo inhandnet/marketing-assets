@@ -274,6 +274,7 @@
 - [IR654-多图-新品发布_ZH.jpg](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/IR654/images/IR654-%E5%A4%9A%E5%9B%BE-%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83_ZH.jpg) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/products/IR654/images/IR654-%E5%A4%9A%E5%9B%BE-%E6%96%B0%E5%93%81%E5%8F%91%E5%B8%83_ZH.jpg) (images, jpg, 1600×25134): IR654 中文新品发布长图，展示工业级 5G 路由器及其功能和应用。
 - [IR654-Video-Factory_AGV_WiFi_Roaming-ZH](https://github.com/inhandnet/marketing-assets/releases/download/IR654-zh/IR654-Video-Factory_AGV_WiFi_Roaming_ZH.mp4) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/products/IR654/videos/IR654-Video-Factory_AGV_WiFi_Roaming-ZH.mp4) (videos, video): IR654 中文视频，演示工厂 AGV 在无线接入点之间切换的过程。
 - [IR654-Video-Factory_Workshop_Connectivity-ZH](https://github.com/inhandnet/marketing-assets/releases/download/IR654-zh/IR654-Video-Factory_Workshop_Connectivity_ZH.mp4) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/products/IR654/videos/IR654-Video-Factory_Workshop_Connectivity-ZH.mp4) (videos, video): IR654 中文视频，展示工厂车间的无线联网和设备调度场景。
+- [IR654-宽温-ZH](https://github.com/inhandnet/marketing-assets/releases/download/IR654-zh/IR654_Video-3878fb_ZH.mp4) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/products/IR654/videos/IR654-%E5%AE%BD%E6%B8%A9-ZH.mp4) (videos, video): IR654 中文创意视频，主题为宽温运行。
 
 ### IR925 — 5G & 4G 路由器 / 工业路由器
 
