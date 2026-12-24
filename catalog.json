@@ -20204,7 +20204,7 @@
       "description": "Underside view showing the central connector and two caps of the ODU302 on a transparent background."
     },
     {
-      "path": "en/products/ODU302/images/ODU302-Christmag_EN.jpg",
+      "path": "en/products/ODU302/images/ODU302-Christmas_EN.jpg",
       "lang": "en",
       "section": "products",
       "type": "images",
@@ -20212,8 +20212,8 @@
       "solution": null,
       "format": "jpg",
       "bytes": 1415399,
-      "url": "https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/ODU302/images/ODU302-Christmag_EN.jpg",
-      "url_cn": "https://media-hub.inhand.com.cn/en/products/ODU302/images/ODU302-Christmag_EN.jpg",
+      "url": "https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/ODU302/images/ODU302-Christmas_EN.jpg",
+      "url_cn": "https://media-hub.inhand.com.cn/en/products/ODU302/images/ODU302-Christmas_EN.jpg",
       "display_name": "ODU302",
       "category": "5G & 4G Routers",
       "category_slug": "routers",
@@ -20221,7 +20221,7 @@
       "group": "ODU302",
       "width": 1400,
       "height": 1750,
-      "thumb": "_generated/thumbs/en/products/ODU302/images/ODU302-Christmag_EN.jpg.webp",
+      "thumb": "_generated/thumbs/en/products/ODU302/images/ODU302-Christmas_EN.jpg.webp",
       "description": "English Christmas poster showing an ODU302 mounted outside a snowy cabin decorated with holiday lights."
     },
     {
