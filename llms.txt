@@ -651,6 +651,10 @@
 - [InHand_5G_Routers_Portfolio_CN_ZH.pdf](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/brand/company/InHand_5G_Routers_Portfolio_CN_ZH.pdf) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/brand/company/InHand_5G_Routers_Portfolio_CN_ZH.pdf) (company, pdf): 映翰通全场景 5G 路由器中文产品合集，覆盖商用、户外、工业和车载场景。
 - [InHand_EC-图片-EC系列单图_ZH.jpg](https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/brand/company/InHand_EC-%E5%9B%BE%E7%89%87-EC%E7%B3%BB%E5%88%97%E5%8D%95%E5%9B%BE_ZH.jpg) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/brand/company/InHand_EC-%E5%9B%BE%E7%89%87-EC%E7%B3%BB%E5%88%97%E5%8D%95%E5%9B%BE_ZH.jpg) (company, jpg, 1575×1968): 中文海报，展示蓝色展台上的六款 EC 系列 AI 边缘计算机，并标注各型号的算力。
 
+### 公司宣传片 — 品牌资料
+
+- [嘉兴工厂·中文版](https://github.com/inhandnet/marketing-assets/releases/download/brand-zh/InHand_Video-9812f3_ZH.mp4) · [国内下载 / China mirror](https://media-hub.inhand.com.cn/zh/brand/videos/%E5%98%89%E5%85%B4%E5%B7%A5%E5%8E%82%C2%B7%E4%B8%AD%E6%96%87%E7%89%88.mp4) (videos, video): 嘉兴工厂中文版介绍视频。
+
 ## English assets (en)
 
 ### CPE02 — 5G & 4G Routers / Business Routers

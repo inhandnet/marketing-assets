@@ -37,6 +37,33 @@
       "description": "中文海报，展示蓝色展台上的六款 EC 系列 AI 边缘计算机，并标注各型号的算力。"
     },
     {
+      "path": "zh/brand/videos/InHand_Video-9812f3_ZH.yml",
+      "lang": "zh",
+      "section": "brand",
+      "type": "videos",
+      "model": null,
+      "solution": null,
+      "format": "video",
+      "bytes": 290,
+      "url": "https://github.com/inhandnet/marketing-assets/releases/download/brand-zh/InHand_Video-9812f3_ZH.mp4",
+      "url_cn": "https://media-hub.inhand.com.cn/zh/brand/videos/%E5%98%89%E5%85%B4%E5%B7%A5%E5%8E%82%C2%B7%E4%B8%AD%E6%96%87%E7%89%88.mp4",
+      "category": "品牌资料",
+      "group": "公司宣传片",
+      "video": {
+        "title": "嘉兴工厂·中文版",
+        "duration": "",
+        "subtitle": "",
+        "description": "",
+        "source": "release",
+        "file": "InHand_Video-9812f3_ZH.mp4",
+        "bytes": 39758547,
+        "download_global": "https://github.com/inhandnet/marketing-assets/releases/download/brand-zh/InHand_Video-9812f3_ZH.mp4",
+        "updated_at": "2026-12-24T08:42:23Z"
+      },
+      "cn_key": "zh/brand/videos/嘉兴工厂·中文版.mp4",
+      "description": "嘉兴工厂中文版介绍视频。"
+    },
+    {
       "path": "zh/products/CPE02/images/CPE02-图片-白色CPE02置于办公桌前_ZH.jpg",
       "lang": "zh",
       "section": "products",
