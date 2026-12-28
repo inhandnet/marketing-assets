@@ -20256,25 +20256,6 @@
       "description": "ODU302 underground EV charging connectivity visual guide showing outdoor signal deployment, 4G LTE backhaul, and remote platform access."
     },
     {
-      "path": "en/products/ODU302/images/ODU302_–_The_Hidden_Connectivity_Behind_Our_Cities_–_Utility_Poles,_Garages_&_ATMs_EN.pdf",
-      "lang": "en",
-      "section": "products",
-      "type": "images",
-      "model": "ODU302",
-      "solution": null,
-      "format": "pdf",
-      "bytes": 7727040,
-      "url": "https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/ODU302/images/ODU302_%E2%80%93_The_Hidden_Connectivity_Behind_Our_Cities_%E2%80%93_Utility_Poles%2C_Garages_%26_ATMs_EN.pdf",
-      "url_cn": "https://media-hub.inhand.com.cn/en/products/ODU302/images/ODU302_%E2%80%93_The_Hidden_Connectivity_Behind_Our_Cities_%E2%80%93_Utility_Poles%2C_Garages_%26_ATMs_EN.pdf",
-      "display_name": "ODU302",
-      "category": "5G & 4G Routers",
-      "category_slug": "routers",
-      "series": "Outdoor Routers",
-      "group": "ODU302",
-      "thumb": "_generated/thumbs/en/products/ODU302/images/ODU302_–_The_Hidden_Connectivity_Behind_Our_Cities_–_Utility_Poles,_Garages_&_ATMs_EN.pdf.webp",
-      "description": ""
-    },
-    {
       "path": "en/products/ODU302/images/ODU302-1_EN.png",
       "lang": "en",
       "section": "products",
@@ -20672,6 +20653,25 @@
       "height": 1417,
       "thumb": "_generated/thumbs/en/products/ODU302/images/ODU302-Image-Warehouse_Cutaway_Diagram_EN.png.webp",
       "description": "Warehouse cutaway diagram showing an exterior ODU302 linked to indoor devices, platforms, and a switch, with English labels, transparent background."
+    },
+    {
+      "path": "en/products/ODU302/images/ODU302_–_The_Hidden_Connectivity_Behind_Our_Cities_–_Utility_Poles,_Garages_&_ATMs_EN.pdf",
+      "lang": "en",
+      "section": "products",
+      "type": "images",
+      "model": "ODU302",
+      "solution": null,
+      "format": "pdf",
+      "bytes": 7727040,
+      "url": "https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/ODU302/images/ODU302_%E2%80%93_The_Hidden_Connectivity_Behind_Our_Cities_%E2%80%93_Utility_Poles%2C_Garages_%26_ATMs_EN.pdf",
+      "url_cn": "https://media-hub.inhand.com.cn/en/products/ODU302/images/ODU302_%E2%80%93_The_Hidden_Connectivity_Behind_Our_Cities_%E2%80%93_Utility_Poles%2C_Garages_%26_ATMs_EN.pdf",
+      "display_name": "ODU302",
+      "category": "5G & 4G Routers",
+      "category_slug": "routers",
+      "series": "Outdoor Routers",
+      "group": "ODU302",
+      "thumb": "_generated/thumbs/en/products/ODU302/images/ODU302_–_The_Hidden_Connectivity_Behind_Our_Cities_–_Utility_Poles,_Garages_&_ATMs_EN.pdf.webp",
+      "description": ""
     },
     {
       "path": "en/products/ODU302/videos/ODU302-Video-Outdoor_Installation_and_Deployment_EN.yml",

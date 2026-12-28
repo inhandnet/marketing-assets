@@ -2,7 +2,7 @@
 
 ## 自动整理
 
-- en/products/ODU302/images/ODU302 – The Hidden Connectivity Behind Our Cities – Utility Poles, Garages & ATMs_EN.pdf → en/products/ODU302/images/ODU302_–_The_Hidden_Connectivity_Behind_Our_Cities_–_Utility_Poles,_Garages_&_ATMs_EN.pdf
+- 无
 
 ## 需要人工处理
 
