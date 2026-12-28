@@ -31,6 +31,7 @@ zh:
     - Eagle-Energy-Manager
     - InCloud-Manager
     - InConnect
+    - InNVR
   - name: 工业无线数据传输终端
     slug: dtu
     models:
