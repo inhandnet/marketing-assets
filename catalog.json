@@ -9587,6 +9587,27 @@
       "description": "Seven-page story — network error, under-counter install, cafe equipment, guest WiFi, power outage, remote dashboard and coffee handoff."
     },
     {
+      "path": "en/products/CR602/images/CR602-Hello-2027-Hello-WiFi7_EN.png",
+      "lang": "en",
+      "section": "products",
+      "type": "images",
+      "model": "CR602",
+      "solution": null,
+      "format": "png",
+      "bytes": 2078118,
+      "url": "https://raw.githubusercontent.com/inhandnet/marketing-assets/main/en/products/CR602/images/CR602-Hello-2027-Hello-WiFi7_EN.png",
+      "url_cn": "https://media-hub.inhand.com.cn/en/products/CR602/images/CR602-Hello-2027-Hello-WiFi7_EN.png",
+      "display_name": "CR602",
+      "category": "5G & 4G Routers",
+      "category_slug": "routers",
+      "series": "Battery-Powered Routers",
+      "group": "CR602",
+      "width": 1200,
+      "height": 1500,
+      "thumb": "_generated/thumbs/en/products/CR602/images/CR602-Hello-2027-Hello-WiFi7_EN.png.webp",
+      "description": "English CR602 New Year poster featuring the router at a nighttime campsite with fireworks and a campfire."
+    },
+    {
       "path": "en/products/CR602/images/CR602-Image-15H_5G_Connectivity_EN.jpg",
       "lang": "en",
       "section": "products",
