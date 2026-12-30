@@ -8053,6 +8053,27 @@
       "description": ""
     },
     {
+      "path": "zh/products/VR624/images/VR624-历史轨迹回放_CN_ZH.png",
+      "lang": "zh",
+      "section": "products",
+      "type": "images",
+      "model": "VR624",
+      "solution": null,
+      "format": "png",
+      "bytes": 1122754,
+      "url": "https://raw.githubusercontent.com/inhandnet/marketing-assets/main/zh/products/VR624/images/VR624-%E5%8E%86%E5%8F%B2%E8%BD%A8%E8%BF%B9%E5%9B%9E%E6%94%BE_CN_ZH.png",
+      "url_cn": "https://media-hub.inhand.com.cn/zh/products/VR624/images/VR624-%E5%8E%86%E5%8F%B2%E8%BD%A8%E8%BF%B9%E5%9B%9E%E6%94%BE_CN_ZH.png",
+      "display_name": "VR624",
+      "category": "车载网关",
+      "category_slug": "vehicle-gateways-1",
+      "series": "车载路由器",
+      "group": "VR624",
+      "width": 1080,
+      "height": 1350,
+      "thumb": "_generated/thumbs/zh/products/VR624/images/VR624-历史轨迹回放_CN_ZH.png.webp",
+      "description": ""
+    },
+    {
       "path": "zh/products/VR624/images/VR624_1_ZH.png",
       "lang": "zh",
       "section": "products",
