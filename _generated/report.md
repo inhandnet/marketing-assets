@@ -2,7 +2,7 @@
 
 ## 自动整理
 
-- zh/products/VR624/images/VR624-历史轨迹回放_CN.png → zh/products/VR624/images/VR624-历史轨迹回放_CN_ZH.png
+- 无
 
 ## 需要人工处理
 
